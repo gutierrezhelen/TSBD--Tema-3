@@ -1,0 +1,6 @@
+[submodule "microservices-angular"]
+	path = microservices-angular
+	url = https://github.com/usuario/microservices-angular.git
+[submodule "microservicios-react"]
+	path = microservicios-react
+	url = https://github.com/HelenGutierrez/microservices-react.git
